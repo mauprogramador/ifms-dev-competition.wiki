@@ -3,3 +3,8 @@
 #### &nbsp;&nbsp;&nbsp; 2.1. [Configuration](https://github.com/mauprogramador/ifms-dev-competition/wiki/Installation#configuration)
 #### &nbsp;&nbsp;&nbsp; 2.2. [Run locally with Venv](https://github.com/mauprogramador/ifms-dev-competition/wiki/Installation#run-locally-with-venv)
 #### &nbsp;&nbsp;&nbsp; 2.3. [Run with Docker](https://github.com/mauprogramador/ifms-dev-competition/wiki/Installation#run-with-docker)
+### 3. [Guides]()
+#### 3.1. [Start new Dynamic]()
+### 4. [Releases]()
+### 5. [Attributions]()
+### 6. [Contact]()
