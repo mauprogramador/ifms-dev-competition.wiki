@@ -1,3 +1,5 @@
 ### 1. [Overview](https://github.com/mauprogramador/ifms-dev-competition/wiki)
 ### 2. [Installation](https://github.com/mauprogramador/ifms-dev-competition/wiki/Installation)
 #### &nbsp;&nbsp;&nbsp; 2.1. [Configuration](https://github.com/mauprogramador/ifms-dev-competition/wiki/Installation#configuration)
+#### &nbsp;&nbsp;&nbsp; 2.2. [Run locally with Venv](https://github.com/mauprogramador/ifms-dev-competition/wiki/Installation#run-locally-with-venv)
+#### &nbsp;&nbsp;&nbsp; 2.3. [Run with Docker](https://github.com/mauprogramador/ifms-dev-competition/wiki/Installation#run-with-docker)
