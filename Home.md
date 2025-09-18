@@ -1,7 +1,7 @@
 # IFMS Dev Competition
 
 <p align="center">
-  <img src="https://github.com/mauprogramador/ifms-dev-competition/ifms.png" width="150" alt="IFMS">
+  <img src="https://github.com/mauprogramador/ifms-dev-competition/blob/main/ifms.png" width="150" alt="IFMS">
 <p>
 <p align="center">
   <em>RESTful API for managing the IFMS Development Competition</em>
