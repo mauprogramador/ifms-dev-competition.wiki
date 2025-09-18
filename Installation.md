@@ -35,50 +35,38 @@ You can create a `.env` file to configure the following options:
 
 ---
 
-## Run locally with a Venv
+## Run locally with Venv
 
 You will need [Python3.12](https://www.python.org/downloads/release/python-31211/) with [Pip](https://pip.pypa.io/en/stable/installation/) and [Venv](https://docs.python.org/3/library/venv.html) installed.
 
 ```bash
 # Create new Venv
-python3.12 -m venv .venv
+make venv
 
 # Activate Venv
 source .venv/bin/activate
+```
 
-# Update Pip
-(.venv) pip install --upgrade pip
+**Option 1:** Install dependencies with Poetry
 
-# Install Wheel and Poetry
-(.venv) pip3 install wheel
-(.venv) pip3 install poetry
+```bash
+(.venv) make poetry-install
+```
 
-# Install dependencies with Poetry [1]
+**Option 2:** Install with Pip
+
+```bash
+(.venv) make pip-install
+```
+
+Run the App locally
 
 
-# Install dependencies with Pip [2]
-(.venv) pip3 install -r requirements/requirements.txt
-(.venv) poetry run playwright install chromium
-
-# Run the App locally
+```bash
 (.venv) make run
 ```
 
-1. Install dependencies with Poetry
-
-```bash
-(.venv) pip3 install poetry
-(.venv) make install
-```
-
-2. Install with Pip
-
-```bash
-
-```
-``````
-
-
+---
 
 ## Run with Docker
 
