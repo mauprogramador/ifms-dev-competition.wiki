@@ -7,4 +7,4 @@
 #### 3.1. [Start new Dynamic]()
 ### 4. [Releases]()
 ### 5. [Attributions]()
-### 6. [Contact]()
+### 6. [Contact](https://github.com/mauprogramador/ifms-dev-competition/wiki/Contact)
