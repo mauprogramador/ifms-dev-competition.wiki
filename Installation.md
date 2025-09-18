@@ -47,13 +47,13 @@ make venv
 source .venv/bin/activate
 ```
 
-**Option 1:** Install dependencies with Poetry
+**Option 1:** Install dependencies with **Poetry**
 
 ```bash
 (.venv) make poetry-install
 ```
 
-**Option 2:** Install with Pip
+**Option 2:** Install with **Pip**
 
 ```bash
 (.venv) make pip-install
